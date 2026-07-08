@@ -1,6 +1,6 @@
 # TextTest regression tests
 
-This folder contains Text-Based Approval tests for the GildedRose Refactoring Kata designed by Emily Bache. They are fairly comprehensive and well worth using if you'd prefer to go straight to the refactoring without writing your own tests first.
+This folder contains Text-Based Approval tests for the GildedRose Refactoring Kata. They are fairly comprehensive and well worth using if you'd prefer to go straight to the refactoring without writing your own tests first.
 
 These tests are designed to be used with the open source testing tool "TextTest", available from [http://texttest.org](http://texttest.org).
 
